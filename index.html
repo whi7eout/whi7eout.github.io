@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>whi7eout — 個人開発アプリ</title>
+<meta name="description" content="個人開発者 whi7eout のiOSアプリ。PHEV Calculator（充電コスト・燃費計算）と OneLapse（動画を選ぶだけでタイムラプス）。">
+<meta property="og:title" content="whi7eout — 個人開発アプリ">
+<meta property="og:description" content="PHEV Calculator と OneLapse。個人開発のiOSアプリ2本。">
+<meta property="og:image" content="https://whi7eout.github.io/assets/whi7eout-icon.jpg">
+<link rel="icon" href="assets/whi7eout-icon.jpg">
+<style>
+  :root {
+    --bg-top: #eef3f6;
+    --bg-bottom: #d7e2ea;
+    --card: rgba(255,255,255,.82);
+    --text: #22384a;
+    --muted: #5b7488;
+    --accent: #2e4a61;
+    --border: rgba(46,74,97,.14);
+    --shadow: 0 10px 30px rgba(34,56,74,.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-top: #16222d;
+      --bg-bottom: #0e161e;
+      --card: rgba(30,45,59,.85);
+      --text: #e8f0f5;
+      --muted: #9db4c4;
+      --accent: #cfe0ec;
+      --border: rgba(207,224,236,.16);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 48px 20px 40px;
+  }
+  main { width: 100%; max-width: 440px; text-align: center; }
+  .avatar {
+    width: 112px; height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: var(--shadow);
+    border: 3px solid var(--card);
+  }
+  h1 { font-size: 28px; letter-spacing: .02em; margin-top: 18px; }
+  .tagline { color: var(--muted); font-size: 14px; line-height: 1.7; margin-top: 8px; }
+  .apps { margin-top: 34px; display: flex; flex-direction: column; gap: 16px; }
+  .app {
+    display: flex; align-items: center; gap: 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 18px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: var(--shadow);
+    text-align: left;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .app:hover, .app:active { transform: translateY(-2px); }
+  .app img { width: 64px; height: 64px; border-radius: 14px; flex-shrink: 0; }
+  .app .name { font-size: 17px; font-weight: 700; }
+  .app .desc { font-size: 13px; color: var(--muted); line-height: 1.6; margin-top: 3px; }
+  .app .cta {
+    margin-left: auto; flex-shrink: 0;
+    font-size: 12px; font-weight: 700;
+    color: var(--accent);
+    border: 1.5px solid var(--accent);
+    border-radius: 999px;
+    padding: 7px 12px;
+    white-space: nowrap;
+  }
+  footer { margin-top: 40px; font-size: 12px; color: var(--muted); line-height: 1.8; }
+</style>
+</head>
+<body>
+<main>
+  <img class="avatar" src="assets/whi7eout-icon.jpg" alt="whi7eout">
+  <h1>whi7eout</h1>
+  <p class="tagline">個人開発者。iOSアプリを作っています。<br>名前の由来は雪山のホワイトアウト。</p>
+
+  <div class="apps">
+    <a class="app" href="https://apps.apple.com/jp/app/id6840233625">
+      <img src="assets/phev-icon.jpg" alt="PHEV Calculator">
+      <div>
+        <div class="name">PHEV Calculator</div>
+        <div class="desc">充電と給油、どっちが得？<br>走行コストをガソリンと電気で比較</div>
+      </div>
+      <span class="cta">App Store</span>
+    </a>
+
+    <a class="app" href="https://apps.apple.com/jp/app/id6840234065">
+      <img src="assets/onelapse-icon.jpg" alt="OneLapse">
+      <div>
+        <div class="name">OneLapse</div>
+        <div class="desc">動画を選ぶだけでタイムラプスに<br>最大50倍速・複数動画の結合対応</div>
+      </div>
+      <span class="cta">App Store</span>
+    </a>
+  </div>
+
+  <footer>© 2026 whi7eout</footer>
+</main>
+</body>
+</html>
